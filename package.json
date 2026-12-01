@@ -1,0 +1,38 @@
+{
+  "name": "asset-iot-management",
+  "version": "1.0.0",
+  "description": "Aplikasi Web Manajemen Aset Berbasis IoT untuk Sekolah",
+  "main": "src/app.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "stop": "node scripts/stop.js",
+    "seed:admin": "node scripts/seedAdmin.js",
+    "keygen:session": "node scripts/generateSecret.js session",
+    "keygen:api": "node scripts/generateSecret.js api",
+    "telegram:import-legacy": "node scripts/importLegacyTelegramChat.js",
+    "telegram:promote": "node scripts/promoteTelegramUser.js",
+    "db:migrate-heartbeat": "node scripts/applyMigration002.js"
+  },
+  "keywords": [
+    "iot",
+    "rfid",
+    "asset-management"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "docx": "^9.7.1",
+    "dotenv": "^16.3.1",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
